@@ -1,0 +1,8 @@
+node_modules
+allure-report
+allure-results
+package-lock.json
+allure
+cypress/screenshots
+cypress/videos
+cypress/reports

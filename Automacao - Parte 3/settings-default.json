@@ -1,0 +1,7 @@
+
+{
+  "baseUrl": "https://www.b3.com.br/",
+  "env": {
+    "apiUrl": "https://www.b3.com.br/"
+  }
+}

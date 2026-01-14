@@ -1,0 +1,4 @@
+<testsuite name="Mocha Tests" tests="2" failures="0" errors="0" skipped="0" timestamp="Mon, 12 Jan 2026 04:53:40 GMT" time="19.372">
+<testcase classname="Consultar empresa mais negociada" name="&#x22;FB001_Validar_Empresa_Mais_Negociada&#x22; (example #1)" time="11.034"/>
+<testcase classname="Consultar empresa mais negociada" name="FA001_Apresentar_Empresas_Pesquisadas (example #1)" time="6.942"/>
+</testsuite>
